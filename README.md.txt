@@ -51,5 +51,10 @@ A short demo video demonstrates the chatbot functionality including:
 - Technical question generation
 - Graceful exit handling
 
+Optional Enhancements
+- Sentiment analysis integrated using TextBlob to gauge candidate emotions during the conversation.
+  This provides additional insights into candidate confidence and engagement during initial screening.
+
 Author
 Anuj Oza
+
